@@ -1,0 +1,9 @@
+#Secrets, never commit
+.env
+
+#Virtual Enviorment
+venv/
+
+#Python bytecode cache
+__pycache__/
+*.pyc
